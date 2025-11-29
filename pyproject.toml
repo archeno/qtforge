@@ -27,7 +27,7 @@ classifiers = [
 
 
 [tool.hatch.version]
-Source = "regex_commit"
+source = "regex_commit"
 path = "src/qtforge/__about__.py"
 pattern = "__version__ = \"(?P<version>.*)\""
 
