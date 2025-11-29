@@ -30,6 +30,11 @@ classifiers = [
 source = "regex_commit"
 path = "src/qtforge/__about__.py"
 pattern = "__version__ = \"(?P<version>.*)\""
+tag_sign = false
+
+
+[tool.hatch.version.hooks]
+post-version = "git-cliff -o  CHANGELOG.md"
 
 # [tool.hatch.version.hooks]
 # commit = true
