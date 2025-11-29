@@ -28,13 +28,15 @@ classifiers = [
 
 [tool.hatch.version]
 path = "src/qtforge/__about__.py"
+pattern = "__version__ = \"(?P<version>.*)\""
+
 [tool.hatch.version.hooks]
 commit = true
 tag = true
 
-[tool.hatch.publish.git]
-tag = true
-tag-pattern = "v{version}"
+# [tool.hatch.publish.git]
+# tag = true
+# tag-pattern = "v{version}"
 
 [project.scripts]
 my_project_cli = "my_project.cli:main"
