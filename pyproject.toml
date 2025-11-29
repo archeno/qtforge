@@ -27,12 +27,13 @@ classifiers = [
 
 
 [tool.hatch.version]
+Source = "regex_commit"
 path = "src/qtforge/__about__.py"
 pattern = "__version__ = \"(?P<version>.*)\""
 
-[tool.hatch.version.hooks]
-commit = true
-tag = true
+# [tool.hatch.version.hooks]
+# commit = true
+# tag = true
 
 # [tool.hatch.publish.git]
 # tag = true
